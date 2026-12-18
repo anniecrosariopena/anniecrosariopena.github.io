@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Case File 002 | The Code Files</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">
+    Skip to main content
+</a>
+
+<header class="site-header">
+    <div class="container">
+        <nav class="navbar">
+
+            <a class="brand" href="index.html">
+                ACRP / THE CODE FILES
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#professional-profile">Profile</a>
+                <a href="index.html#case-files">Case Files</a>
+                <a href="code-review.html">Code Review</a>
+                <a href="index.html#evidence-locker">Evidence Locker</a>
+            </div>
+
+        </nav>
+    </div>
+</header>
+
+<main id="main-content">
+
+    <!-- CASE FILE INTRODUCTION -->
+
+    <section class="hero">
+        <div class="container">
+
+            <p class="eyebrow">
+                Classified Investigation / Case File 002
+            </p>
+
+            <h1>
+                The Mystery of the
+                <span style="color: #e9a6c5;">Missing Algorithm.</span>
+            </h1>
+
+            <p class="eyebrow">
+                Algorithms and Data Structures
+            </p>
+
+            <p>
+                Finding the evidence was no longer the problem.
+                The real mystery was determining which evidence
+                deserved our attention first.
+            </p>
+
+            <p>
+                The mission? Transform a traditional filtering
+                system into a configurable ranking solution
+                that supports more informed decision-making.
+            </p>
+
+            <div class="button-group">
+
+                <a class="btn btn-primary"
+                   href="downloads/Enhancement_Two_Algorithms.zip"
+                   download>
+                    Download Enhanced Artifact
+                </a>
+
+                <a class="btn btn-secondary"
+                   href="narratives/enhancement-two.docx"
+                   download>
+                    Read Investigation Narrative
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ORIGINAL ARTIFACT -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit A / Original Evidence</p>
+                <h2>Finding Candidates Was Only the Beginning</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Grazioso Salvare Animal Rescue Dashboard</h3>
+
+                <p>
+                    Following the software engineering enhancement,
+                    the application provided a modular architecture,
+                    customizable search filters and candidate comparison
+                    functionality.
+                </p>
+
+                <p>
+                    However filtering candidates only determined
+                    which animals satisfied specific eligibility
+                    requirements. It did not establish how closely
+                    individual candidates aligned with a user's
+                    additional preferences.
+                </p>
+
+                <p>
+                    This presented an opportunity to apply algorithmic
+                    principles and data structures to develop a more
+                    meaningful candidate evaluation process.
+                </p>
+
+                <div class="button-group">
+
+                    <a class="btn btn-secondary"
+                       href="downloads/Original_Artifact.zip"
+                       download>
+                        Examine Original Evidence
+                    </a>
+
+                    <a class="btn btn-secondary"
+                       href="software-engineering.html">
+                        Review Previous Investigation
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- INVESTIGATION FINDINGS -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit B / Investigation Findings</p>
+                <h2>Following the Algorithmic Clues</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Clue 01 — Filtering Is Not Ranking</h3>
+
+                <p>
+                    Multiple animals could satisfy the same rescue
+                    eligibility criteria without necessarily aligning
+                    equally with a user's preferences.
+                </p>
+
+                <h3>Clue 02 — Preferences Are Not Universal</h3>
+
+                <p>
+                    Different users may prioritize breed or age
+                    differently. A configurable scoring system would
+                    provide greater flexibility than a fixed ranking.
+                </p>
+
+                <h3>Clue 03 — Results Need to Be Explainable</h3>
+
+                <p>
+                    A numerical score alone does not explain why
+                    one candidate appears above another. Providing
+                    individual scoring components would improve
+                    transparency.
+                </p>
+
+                <h3>Clue 04 — Efficiency Matters</h3>
+
+                <p>
+                    The ranking algorithm needed to process candidate
+                    records efficiently while producing consistent,
+                    predictable results.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ALGORITHMIC SOLUTION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit C / Algorithm Reconstruction</p>
+                <h2>Building the Ranking Engine</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Stage 01 — Eligibility Screening</h3>
+
+                <p>
+                    Before calculating a preference score, candidates
+                    must satisfy the selected rescue category's
+                    established eligibility requirements.
+                </p>
+
+                <ul>
+                    <li>Animal type.</li>
+                    <li>Eligible rescue breeds.</li>
+                    <li>Required sex and reproductive status.</li>
+                    <li>Category-specific age range.</li>
+                </ul>
+
+                <h3>Stage 02 — Weighted Preference Scoring</h3>
+
+                <p>
+                    Eligible candidates are evaluated using a
+                    configurable combination of breed preference
+                    and preferred age.
+                </p>
+
+                <p>
+                    The default configuration assigns 60 percent
+                    of the available score to breed preference
+                    and 40 percent to age preference.
+                </p>
+
+                <p>
+                    Users can adjust these weights according to
+                    their priorities while maintaining a combined
+                    maximum score of 100 points.
+                </p>
+
+                <h3>Stage 03 — Deterministic Ranking</h3>
+
+                <p>
+                    Candidates are sorted by their calculated
+                    preference scores in descending order.
+                    Animal identifiers and MongoDB record identifiers
+                    provide additional tie-breaking criteria.
+                </p>
+
+                <h3>Stage 04 — Explainable Results</h3>
+
+                <p>
+                    Each ranked record includes its position,
+                    total preference score, individual scoring
+                    components and an explanation of the result.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- SCORING MODEL -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit D / Scoring Evidence</p>
+                <h2>Breaking Down the Numbers</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Breed Preference</h3>
+
+                <p>
+                    A candidate receives the configured breed
+                    weight when its breed matches the user's
+                    preferred breed. Otherwise, it receives
+                    zero breed preference points.
+                </p>
+
+                <h3>Age Preference</h3>
+
+                <p>
+                    Age points are calculated according to the
+                    distance between the candidate's age and
+                    the user's preferred age, normalized using
+                    the rescue category's permitted age range.
+                </p>
+
+                <h3>Total Preference Score</h3>
+
+                <pre><code>Total Score = Breed Points + Age Points</code></pre>
+
+                <p>
+                    Scores range from zero to 100 and represent
+                    alignment with the user's selected preferences.
+                </p>
+
+                <p>
+                    <strong>Important:</strong>
+                    These scores do not represent scientifically
+                    validated rescue suitability or replace
+                    professional animal evaluations.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- DATA STRUCTURES AND COMPLEXITY -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit E / Computational Analysis</p>
+                <h2>The Science Behind the Investigation</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Data Structures</h3>
+
+                <ul>
+                    <li>
+                        <strong>Dictionaries:</strong>
+                        Store rescue criteria, candidate attributes,
+                        user preferences and calculated scores.
+                    </li>
+
+                    <li>
+                        <strong>Lists:</strong>
+                        Organize candidate records and ranked results.
+                    </li>
+
+                    <li>
+                        <strong>Tuples:</strong>
+                        Provide multi-attribute sorting keys for
+                        consistent ranking and tie-breaking.
+                    </li>
+                </ul>
+
+                <h3>Time Complexity</h3>
+
+                <p>
+                    Eligibility screening and score calculation
+                    require a linear traversal of candidate records,
+                    resulting in O(n) time complexity under fixed
+                    scoring criteria.
+                </p>
+
+                <p>
+                    Sorting the ranked candidates requires
+                    O(n log n) time in the worst case.
+                    Therefore, the overall ranking algorithm
+                    has a worst-case time complexity of O(n log n).
+                </p>
+
+                <h3>Space Complexity</h3>
+
+                <p>
+                    The algorithm uses O(n) additional space
+                    to maintain ranked candidate records without
+                    modifying the original input records.
+                </p>
+
+                <p>
+                    This analysis describes the ranking algorithm
+                    itself and excludes database retrieval and
+                    dashboard rendering costs.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- TECHNICAL IMPLEMENTATION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit F / Technical Implementation</p>
+                <h2>Tools of the Investigation</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>ranking_service.py</h3>
+
+                <p>
+                    Introduced a dedicated ranking service responsible
+                    for preference validation, eligibility verification,
+                    score calculation and deterministic sorting.
+                </p>
+
+                <h3>dashboard.py</h3>
+
+                <p>
+                    Integrated configurable ranking controls into
+                    the existing dashboard, including preferred
+                    breed selection, preferred age and an adjustable
+                    weighting slider.
+                </p>
+
+                <h3>test_ranking_service.py</h3>
+
+                <p>
+                    Provided automated validation of scoring,
+                    ranking behavior, invalid inputs, eligibility
+                    requirements and edge cases.
+                </p>
+
+                <h3>benchmark_ranking.py</h3>
+
+                <p>
+                    Provided a dedicated benchmarking utility
+                    for evaluating ranking performance.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- TESTING AND VALIDATION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit G / Evidence Verification</p>
+                <h2>29 Tests. One Stronger Algorithm.</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>29 Automated Ranking Tests Passed</h3>
+
+                <p>
+                    The ranking service was validated using
+                    automated unit tests and manual application
+                    testing.
+                </p>
+
+                <ul>
+                    <li>Correct weighted score calculations.</li>
+                    <li>Descending preference-score ordering.</li>
+                    <li>Consistent tie-breaking behavior.</li>
+                    <li>Invalid preference rejection.</li>
+                    <li>Ineligible candidate exclusion.</li>
+                    <li>Empty candidate-list handling.</li>
+                    <li>Preservation of original input records.</li>
+                    <li>Support for zero-weight scoring components.</li>
+                </ul>
+
+                <p>
+                    The ranking functionality was also integrated
+                    and tested within the existing interactive
+                    dashboard.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- COURSE OUTCOMES -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit H / Academic Alignment</p>
+                <h2>Connecting the Evidence</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Course Outcome 3</h3>
+
+                <p>
+                    Demonstrated the ability to design and evaluate
+                    computing solutions using algorithmic principles,
+                    appropriate data structures, complexity analysis
+                    and consideration of implementation trade-offs.
+                </p>
+
+                <h3>Course Outcome 4</h3>
+
+                <p>
+                    Demonstrated the application of appropriate
+                    computing techniques and tools to develop
+                    a configurable ranking solution that supports
+                    organizational decision-making.
+                </p>
+
+                <h3>Supporting Course Outcomes</h3>
+
+                <p>
+                    Explainable scoring and technical documentation
+                    support professional communication, while input
+                    validation and preservation of original records
+                    demonstrate defensive programming practices.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PROFESSIONAL REFLECTION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Investigator's Notes</p>
+                <h2>Not Every Answer Is the Best Answer</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <p>
+                    This enhancement helped me recognize the
+                    difference between retrieving information
+                    and transforming that information into
+                    something that supports meaningful decisions.
+                </p>
+
+                <p>
+                    Developing the ranking algorithm required me
+                    to consider not only how to calculate a score
+                    but also how to make the results consistent,
+                    understandable and adaptable to different
+                    user preferences.
+                </p>
+
+                <p>
+                    From a technical project management perspective,
+                    this experience reinforced the importance of
+                    understanding how technical decisions influence
+                    the people who rely on an application.
+                </p>
+
+                <p>
+                    An algorithm can produce mathematically correct
+                    results and still fail to provide meaningful
+                    value if its purpose, assumptions and limitations
+                    are not communicated effectively.
+                </p>
+
+                <p>
+                    This enhancement allowed me to combine
+                    algorithmic problem-solving with my interest
+                    in developing technology that supports
+                    informed organizational decisions.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- EVIDENCE DOWNLOADS -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Evidence Locker / Case File 002</p>
+                <h2>Examine the Evidence Yourself</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <p>
+                    Explore the original artifact, enhanced ranking
+                    implementation, supporting narrative and
+                    technical documentation.
+                </p>
+
+                <div class="button-group">
+
+                    <a class="btn btn-secondary"
+                       href="downloads/Original_Artifact.zip"
+                       download>
+                        Original Artifact
+                    </a>
+
+                    <a class="btn btn-primary"
+                       href="downloads/Enhancement_Two_Algorithms.zip"
+                       download>
+                        Enhanced Artifact
+                    </a>
+
+                    <a class="btn btn-secondary"
+                       href="narratives/enhancement-two.docx"
+                       download>
+                        Enhancement Narrative
+                    </a>
+
+                    <a class="btn btn-secondary"
+                       href="artifacts/enhancement-two/README.md">
+                        Technical Documentation
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- NEXT INVESTIGATION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Case Status / Enhancement Complete</p>
+                <h2>Two Mysteries Solved. One Remains.</h2>
+
+                <p>
+                    With a stronger application architecture
+                    and an intelligent ranking system in place,
+                    the final investigation turns toward the
+                    database itself.
+                </p>
+
+            </div>
+
+            <div class="button-group">
+
+                <a class="btn btn-secondary"
+                   href="software-engineering.html">
+                    Previous Case: Software Engineering
+                </a>
+
+                <a class="btn btn-primary"
+                   href="databases.html">
+                    Next Case: Databases
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+
+        <p class="eyebrow">
+            ACRP / THE CODE FILES
+        </p>
+
+        <p>
+            &copy; 2026 Annie Carolina Rosario Pena.
+        </p>
+
+        <p>
+            Designed with curiosity, purpose
+            and a little mystery.
+        </p>
+
+    </div>
+</footer>
+
+</body>
+</html>

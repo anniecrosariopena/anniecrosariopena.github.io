@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Case File 001 | The Code Files</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">
+    Skip to main content
+</a>
+
+<header class="site-header">
+    <div class="container">
+        <nav class="navbar">
+            <a class="brand" href="index.html">
+                ACRP / THE CODE FILES
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#professional-profile">Profile</a>
+                <a href="index.html#case-files">Case Files</a>
+                <a href="code-review.html">Code Review</a>
+                <a href="index.html#evidence-locker">Evidence Locker</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main id="main-content">
+
+    <!-- CASE FILE INTRODUCTION -->
+
+    <section class="hero">
+        <div class="container">
+
+            <p class="eyebrow">
+                Classified Investigation / Case File 001
+            </p>
+
+            <h1>
+                The Curious Case of the
+                <span>Unmaintainable Code.</span>
+            </h1>
+
+            <p class="eyebrow">
+                Software Design and Engineering
+            </p>
+
+            <p>
+                Every investigation begins with a problem.
+                In this case, the evidence pointed toward an
+                application that worked but had significant
+                opportunities for improvement in its architecture,
+                maintainability, security and user experience.
+            </p>
+
+            <p>
+                The mission? Transform an existing academic
+                application into a more organized, reliable
+                and adaptable software solution.
+            </p>
+
+            <div class="button-group">
+                <a class="btn btn-primary"
+                   href="downloads/Enhancement_One_Software_Engineering.zip"
+                   download>
+                    Download Enhanced Artifact
+                </a>
+
+                <a class="btn btn-secondary"
+                   href="narratives/enhancement-one.docx"
+                   download>
+                    Read Investigation Narrative
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ORIGINAL ARTIFACT -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit A / Original Evidence</p>
+                <h2>Where It All Began</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Grazioso Salvare Animal Rescue Dashboard</h3>
+
+                <p>
+                    Originally developed for CS-340: Client/Server
+                    Development, this artifact was designed to help
+                    Grazioso Salvare identify potential search-and-rescue
+                    animals using animal shelter records.
+                </p>
+
+                <p>
+                    The original application connected a Python-based
+                    dashboard to a MongoDB database and provided
+                    rescue-category filtering, interactive data
+                    visualization and geographic information.
+                </p>
+
+                <p>
+                    Although the application fulfilled its original
+                    purpose, revisiting the project during my Computer
+                    Science capstone allowed me to identify opportunities
+                    to improve its structure and functionality.
+                </p>
+
+                <div class="button-group">
+                    <a class="btn btn-secondary"
+                       href="downloads/Original_Artifact.zip"
+                       download>
+                        Examine Original Evidence
+                    </a>
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- INVESTIGATION FINDINGS -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit B / Investigation Findings</p>
+                <h2>Following the Clues</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Clue 01 — Application Architecture</h3>
+
+                <p>
+                    The original notebook combined multiple application
+                    responsibilities within the same environment.
+                    Separating those responsibilities would make the
+                    application easier to understand, maintain and extend.
+                </p>
+
+                <h3>Clue 02 — Security</h3>
+
+                <p>
+                    Database credentials required stronger protection.
+                    Moving sensitive configuration into environment
+                    variables reduced the risk of exposing credentials
+                    within the application source code.
+                </p>
+
+                <h3>Clue 03 — User Experience</h3>
+
+                <p>
+                    The original dashboard offered predefined rescue
+                    filters but provided limited flexibility for
+                    investigating and comparing individual candidates.
+                </p>
+
+                <h3>Clue 04 — Reliability</h3>
+
+                <p>
+                    Additional input validation, error handling and
+                    testing were necessary to improve confidence in
+                    the application's behavior.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- IMPLEMENTED ENHANCEMENTS -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit C / Reconstructed Evidence</p>
+                <h2>The Engineering Solution</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Modular Software Architecture</h3>
+
+                <p>
+                    The application was reorganized into separate
+                    components with clearly defined responsibilities.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>database.py:</strong>
+                        Database connectivity, configuration and CRUD
+                        operations.
+                    </li>
+
+                    <li>
+                        <strong>rescue_service.py:</strong>
+                        Rescue eligibility criteria, search logic and
+                        candidate comparison.
+                    </li>
+
+                    <li>
+                        <strong>dashboard.py:</strong>
+                        User interface, interactive controls,
+                        visualizations and application callbacks.
+                    </li>
+
+                    <li>
+                        <strong>assets:</strong>
+                        Stylesheets and visual resources supporting
+                        a consistent interface.
+                    </li>
+                </ul>
+
+                <h3>Enhanced Application Functionality</h3>
+
+                <ul>
+                    <li>Custom breed and age filtering.</li>
+                    <li>Side-by-side animal candidate comparison.</li>
+                    <li>Improved interactive charts and mapping.</li>
+                    <li>Redesigned dashboard interface.</li>
+                    <li>Input validation and defensive programming.</li>
+                    <li>Environment-based database configuration.</li>
+                    <li>Improved technical documentation.</li>
+                    <li>Dedicated database and service testing.</li>
+                </ul>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit D / Technical Expertise</p>
+                <h2>Tools of the Investigation</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <ul>
+                    <li>Python</li>
+                    <li>Object-Oriented Programming</li>
+                    <li>Software Architecture</li>
+                    <li>Separation of Concerns</li>
+                    <li>MongoDB and PyMongo</li>
+                    <li>Dash and Plotly</li>
+                    <li>Pandas</li>
+                    <li>HTML and CSS</li>
+                    <li>Defensive Programming</li>
+                    <li>Software Testing</li>
+                    <li>Technical Documentation</li>
+                </ul>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- TESTING AND VALIDATION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit E / Evidence Verification</p>
+                <h2>Trust the Evidence, Not the Assumptions</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <p>
+                    Implementing new functionality was only one part
+                    of the investigation. Verifying that the application
+                    continued to behave as expected was equally important.
+                </p>
+
+                <h3>Functional Validation</h3>
+
+                <ul>
+                    <li>Database records loaded successfully.</li>
+                    <li>Rescue-category filtering operated correctly.</li>
+                    <li>Custom search filters returned expected results.</li>
+                    <li>Candidate comparison operated successfully.</li>
+                    <li>Charts and geographic visualizations updated.</li>
+                    <li>Dashboard visual resources displayed correctly.</li>
+                </ul>
+
+                <h3>Automated Validation</h3>
+
+                <p>
+                    Dedicated database and rescue-service test suites
+                    were executed successfully to validate application
+                    behavior, including input validation and error handling.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- COURSE OUTCOMES -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit F / Academic Alignment</p>
+                <h2>Connecting the Evidence</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Course Outcome 3</h3>
+
+                <p>
+                    Demonstrated the ability to design and evaluate
+                    computing solutions by restructuring the application
+                    and considering maintainability, reliability and
+                    architectural trade-offs.
+                </p>
+
+                <h3>Course Outcome 4</h3>
+
+                <p>
+                    Demonstrated the application of appropriate tools
+                    and techniques to develop a computing solution
+                    that provides meaningful functionality and supports
+                    organizational objectives.
+                </p>
+
+                <h3>Course Outcome 5</h3>
+
+                <p>
+                    Demonstrated a security mindset through
+                    environment-based credential management,
+                    input validation and defensive programming.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PROFESSIONAL REFLECTION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Investigator's Notes</p>
+                <h2>Lessons Beyond the Code</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <p>
+                    One of the most valuable lessons I learned through
+                    this enhancement is that successful software
+                    engineering extends beyond writing code that works.
+                    It also requires considering how that code will be
+                    maintained, tested, understood and expanded over time.
+                </p>
+
+                <p>
+                    My professional experience in software engineering
+                    has helped me appreciate the importance of these
+                    considerations, particularly when applications are
+                    supported by multiple teams and must evolve alongside
+                    changing business requirements.
+                </p>
+
+                <p>
+                    This enhancement allowed me to approach an existing
+                    application with a more mature engineering mindset.
+                    Rather than simply adding features, I focused on
+                    building a stronger foundation that could support
+                    future improvements.
+                </p>
+
+                <p>
+                    As someone interested in both software engineering
+                    and technical project management, I believe this
+                    ability to connect technical decisions with
+                    long-term organizational needs is particularly
+                    valuable.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- EVIDENCE DOWNLOADS -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Evidence Locker / Case File 001</p>
+                <h2>Examine the Evidence Yourself</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <p>
+                    The original artifact, enhanced implementation
+                    and accompanying narrative are available for
+                    further examination.
+                </p>
+
+                <div class="button-group">
+
+                    <a class="btn btn-secondary"
+                       href="downloads/Original_Artifact.zip"
+                       download>
+                        Original Artifact
+                    </a>
+
+                    <a class="btn btn-primary"
+                       href="downloads/Enhancement_One_Software_Engineering.zip"
+                       download>
+                        Enhanced Artifact
+                    </a>
+
+                    <a class="btn btn-secondary"
+                       href="narratives/enhancement-one.docx"
+                       download>
+                        Enhancement Narrative
+                    </a>
+
+                    <a class="btn btn-secondary"
+                       href="artifacts/enhancement-one/README.md">
+                        Technical Documentation
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- NEXT INVESTIGATION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Case Status / Enhancement Complete</p>
+                <h2>One Mystery Solved. Two More to Go.</h2>
+
+                <p>
+                    With the application's foundation strengthened,
+                    the next investigation explores how algorithms
+                    and data structures can support more meaningful
+                    decision-making.
+                </p>
+            </div>
+
+            <div class="button-group">
+
+                <a class="btn btn-secondary"
+                   href="index.html#case-files">
+                    Return to Case Files
+                </a>
+
+                <a class="btn btn-primary"
+                   href="algorithms.html">
+                    Next Case: Algorithms
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+
+        <p class="eyebrow">
+            ACRP / THE CODE FILES
+        </p>
+
+        <p>
+            &copy; 2026 Annie Carolina Rosario Pena.
+        </p>
+
+        <p>
+            Designed with curiosity, purpose
+            and a little mystery.
+        </p>
+
+    </div>
+</footer>
+
+</body>
+</html>

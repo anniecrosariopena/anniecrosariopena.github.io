@@ -1,0 +1,33 @@
+# IDE configuration
+.idea/
+.vscode/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

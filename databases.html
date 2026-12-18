@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Case File 003 | The Code Files</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">
+    Skip to main content
+</a>
+
+<header class="site-header">
+    <div class="container">
+        <nav class="navbar">
+
+            <a class="brand" href="index.html">
+                ACRP / THE CODE FILES
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#professional-profile">Profile</a>
+                <a href="index.html#case-files">Case Files</a>
+                <a href="code-review.html">Code Review</a>
+                <a href="index.html#evidence-locker">Evidence Locker</a>
+            </div>
+
+        </nav>
+    </div>
+</header>
+
+<main id="main-content">
+
+    <!-- CASE FILE INTRODUCTION -->
+
+    <section class="hero">
+        <div class="container">
+
+            <p class="eyebrow">
+                Classified Investigation / Case File 003
+            </p>
+
+            <h1>
+                The Mystery
+                <span style="color: #e9a6c5;">Beneath the Data.</span>
+            </h1>
+
+            <p class="eyebrow">
+                Database Design, Optimization and Intelligence
+            </p>
+
+            <p>
+                Ten thousand records. Countless possibilities.
+                One final investigation.
+            </p>
+
+            <p>
+                The evidence was there all along, hidden beneath
+                layers of animal shelter records. The final challenge
+                was determining how to retrieve, analyze and transform
+                that information more efficiently.
+            </p>
+
+            <p>
+                The mission? Transform a functional database into
+                a stronger foundation for performance, analytics
+                and informed organizational decision-making.
+            </p>
+
+            <div class="button-group">
+
+                <a class="btn btn-primary"
+                   href="downloads/Enhancement_Three_Databases.zip"
+                   download>
+                    Download Enhanced Artifact
+                </a>
+
+                <a class="btn btn-secondary"
+                   href="narratives/enhancement-three.docx"
+                   download>
+                    Read Investigation Narrative
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ORIGINAL ARTIFACT -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit A / Original Evidence</p>
+                <h2>The Evidence Was Always There</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Grazioso Salvare Animal Rescue Dashboard</h3>
+
+                <p>
+                    The original CS-340 application used MongoDB
+                    to store and retrieve animal shelter records.
+                    Its database layer supported create, read,
+                    update and delete operations and provided
+                    information for the interactive dashboard.
+                </p>
+
+                <p>
+                    The first two capstone enhancements improved
+                    the application's architecture and introduced
+                    configurable candidate ranking. However,
+                    opportunities remained to improve database
+                    query efficiency and analytical capabilities.
+                </p>
+
+                <p>
+                    This final enhancement focused on the database
+                    itself, examining how information was retrieved,
+                    processed and transformed into meaningful insights.
+                </p>
+
+                <div class="button-group">
+
+                    <a class="btn btn-secondary"
+                       href="downloads/Original_Artifact.zip"
+                       download>
+                        Examine Original Evidence
+                    </a>
+
+                    <a class="btn btn-secondary"
+                       href="algorithms.html">
+                        Review Previous Investigation
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- INVESTIGATION FINDINGS -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit B / Investigation Findings</p>
+                <h2>What Was Hiding Beneath the Surface?</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Clue 01 — Limited Database Indexing</h3>
+
+                <p>
+                    The original collection contained 10,000 animal
+                    shelter records and relied on MongoDB's default
+                    identifier index.
+                </p>
+
+                <p>
+                    Frequently used application queries presented
+                    opportunities for additional indexing strategies.
+                </p>
+
+                <h3>Clue 02 — Application-Side Processing</h3>
+
+                <p>
+                    Existing dashboard visualizations relied on
+                    processing retrieved records within the
+                    application. MongoDB aggregation pipelines
+                    provided an opportunity to perform additional
+                    analytical operations directly within the database.
+                </p>
+
+                <h3>Clue 03 — Performance Needed Evidence</h3>
+
+                <p>
+                    Adding indexes alone would not establish whether
+                    database performance had improved. A controlled
+                    benchmarking process was necessary to evaluate
+                    query execution before and after indexing.
+                </p>
+
+                <h3>Clue 04 — Protecting Existing Evidence</h3>
+
+                <p>
+                    Database enhancements needed to be implemented
+                    without compromising the original collection
+                    or its existing records.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- DATABASE ENVIRONMENT -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit C / Controlled Investigation</p>
+                <h2>Preserving the Original Evidence</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Original Database</h3>
+
+                <pre><code>aac.animals</code></pre>
+
+                <p>
+                    The original collection was preserved as
+                    the baseline artifact.
+                </p>
+
+                <h3>Isolated Development Database</h3>
+
+                <pre><code>aac_capstone.animals</code></pre>
+
+                <p>
+                    A separate development collection containing
+                    the same 10,000 records was established for
+                    implementing and evaluating database enhancements.
+                </p>
+
+                <p>
+                    This approach allowed indexing, aggregation
+                    development and performance testing to occur
+                    without modifying the original database collection.
+                </p>
+
+                <h3>Record Integrity</h3>
+
+                <p>
+                    Record counts were verified before and after
+                    index creation to confirm that all 10,000
+                    records remained available.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- INDEXING STRATEGY -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit D / Database Optimization</p>
+                <h2>Four New Clues. Four Strategic Indexes.</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Index 01 — Rescue Category</h3>
+
+                <pre><code>idx_rescue_category</code></pre>
+
+                <p>
+                    A compound index designed to support
+                    rescue-category queries involving animal type,
+                    sex upon outcome, breed and age.
+                </p>
+
+                <h3>Index 02 — Breed and Age</h3>
+
+                <pre><code>idx_breed_age</code></pre>
+
+                <p>
+                    A compound index supporting customized
+                    candidate searches involving breed and age.
+                </p>
+
+                <h3>Index 03 — Age</h3>
+
+                <pre><code>idx_age</code></pre>
+
+                <p>
+                    An index supporting age-based filtering
+                    independently of breed selection.
+                </p>
+
+                <h3>Index 04 — Animal Identifier</h3>
+
+                <pre><code>idx_animal_id</code></pre>
+
+                <p>
+                    An index supporting animal identifier lookups
+                    and candidate comparison operations.
+                    The index is non-unique to accommodate
+                    multiple shelter records associated with
+                    the same animal identifier.
+                </p>
+
+                <h3>Engineering Trade-Offs</h3>
+
+                <p>
+                    Indexes can improve appropriate read operations,
+                    but they also require additional storage and
+                    maintenance during write operations.
+                </p>
+
+                <p>
+                    The indexing strategy was therefore designed
+                    around existing application query patterns
+                    rather than indiscriminately indexing every
+                    available database field.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PERFORMANCE BENCHMARKING -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit E / Forensic Performance Analysis</p>
+                <h2>Let the Numbers Tell the Story</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Before and After Indexing</h3>
+
+                <p>
+                    A dedicated benchmarking utility was developed
+                    to evaluate representative application queries
+                    before and after the implementation of
+                    additional database indexes.
+                </p>
+
+                <p>
+                    The benchmarking process collected client-side
+                    timing measurements and MongoDB execution
+                    statistics while verifying query result counts.
+                </p>
+
+                <h3>Performance Measurements</h3>
+
+                <ul>
+                    <li>Number of returned documents.</li>
+                    <li>Number of examined documents.</li>
+                    <li>Number of examined index keys.</li>
+                    <li>Minimum, median and maximum client execution times.</li>
+                    <li>Median server execution time.</li>
+                    <li>MongoDB query execution stages.</li>
+                </ul>
+
+                <h3>Verified Example — Animal ID Lookup</h3>
+
+                <ul>
+                    <li>Documents returned: 1.</li>
+                    <li>Documents examined: 1.</li>
+                    <li>Index keys examined: 1.</li>
+                    <li>Median client execution time: 0.516 milliseconds.</li>
+                    <li>Execution stages: FETCH and IXSCAN.</li>
+                </ul>
+
+                <p>
+                    These results demonstrate an indexed lookup
+                    within the tested development environment.
+                    Actual execution times may vary depending
+                    on hardware, database configuration and workload.
+                </p>
+
+                <h3>Original Benchmark Evidence</h3>
+
+                <div class="button-group">
+
+                    <a class="btn btn-secondary"
+                       href="artifacts/enhancement-three/benchmark_results/before_indexing.json"
+                       download>
+                        Before Indexing Results
+                    </a>
+
+                    <a class="btn btn-primary"
+                       href="artifacts/enhancement-three/benchmark_results/after_indexing.json"
+                       download>
+                        After Indexing Results
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- AGGREGATION PIPELINES -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit F / Database Intelligence</p>
+                <h2>Turning Evidence into Intelligence</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>MongoDB Aggregation Pipelines</h3>
+
+                <p>
+                    A dedicated analytics service was introduced
+                    to perform analytical operations directly
+                    within MongoDB.
+                </p>
+
+                <p>
+                    Aggregation pipelines allow database records
+                    to be filtered, grouped, summarized and
+                    organized into meaningful analytical results.
+                </p>
+
+                <h3>Implemented Analytical Capabilities</h3>
+
+                <ul>
+                    <li>Animal type distribution.</li>
+                    <li>Breed distribution.</li>
+                    <li>Shelter outcome distribution.</li>
+                    <li>Average, minimum and maximum age statistics.</li>
+                    <li>Rescue-category candidate summaries.</li>
+                    <li>Database-driven dashboard intelligence.</li>
+                </ul>
+
+                <p>
+                    These capabilities complement the existing
+                    application-side visualizations and demonstrate
+                    how database technologies can support
+                    organizational reporting and analysis.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- QUANTIFIABLE RESULTS -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit G / Quantifiable Evidence</p>
+                <h2>10,000 Records. A Clearer Picture.</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Database Intelligence Findings</h3>
+
+                <ul>
+                    <li>
+                        <strong>10,000</strong>
+                        animal shelter records analyzed.
+                    </li>
+
+                    <li>
+                        <strong>116.1 weeks</strong>
+                        average recorded animal age.
+                    </li>
+
+                    <li>
+                        <strong>4</strong>
+                        additional database indexes implemented.
+                    </li>
+
+                    <li>
+                        <strong>5</strong>
+                        total indexes, including MongoDB's default index.
+                    </li>
+                </ul>
+
+                <h3>Rescue Category Intelligence</h3>
+
+                <table style="width: 100%; border-collapse: collapse;">
+                    <thead>
+                        <tr style="border-bottom: 1px solid #e9a6c5;">
+                            <th style="padding: 12px; text-align: left;">
+                                Rescue Category
+                            </th>
+                            <th style="padding: 12px; text-align: left;">
+                                Matching Records
+                            </th>
+                            <th style="padding: 12px; text-align: left;">
+                                Average Age
+                            </th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td style="padding: 12px;">Water Rescue</td>
+                            <td style="padding: 12px;">17</td>
+                            <td style="padding: 12px;">62.1 weeks</td>
+                        </tr>
+
+                        <tr>
+                            <td style="padding: 12px;">Mountain Rescue</td>
+                            <td style="padding: 12px;">5</td>
+                            <td style="padding: 12px;">92.8 weeks</td>
+                        </tr>
+
+                        <tr>
+                            <td style="padding: 12px;">Disaster Rescue</td>
+                            <td style="padding: 12px;">4</td>
+                            <td style="padding: 12px;">141.4 weeks</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>
+                    These figures represent matching records
+                    within the tested dataset and established
+                    rescue-category criteria. They do not represent
+                    professionally certified rescue animals.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- TECHNICAL IMPLEMENTATION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit H / Technical Implementation</p>
+                <h2>Tools of the Final Investigation</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>analytics_service.py</h3>
+
+                <p>
+                    Introduced a dedicated service for MongoDB
+                    aggregation pipelines, statistical summaries
+                    and database-driven analytical results.
+                </p>
+
+                <h3>manage_indexes.py</h3>
+
+                <p>
+                    Provided a dedicated utility for creating
+                    and validating the database indexing strategy.
+                </p>
+
+                <h3>benchmark_database.py</h3>
+
+                <p>
+                    Supported controlled query performance
+                    evaluation and documented execution statistics
+                    before and after indexing.
+                </p>
+
+                <h3>dashboard.py</h3>
+
+                <p>
+                    Integrated a new Database Intelligence section
+                    containing statistical indicators, analytical
+                    visualizations and rescue-category summaries.
+                </p>
+
+                <h3>test_analytics_service.py</h3>
+
+                <p>
+                    Provided automated validation of database
+                    analytics, aggregation results, input validation
+                    and edge-case handling.
+                </p>
+
+                <h3>Technical Skills Demonstrated</h3>
+
+                <ul>
+                    <li>MongoDB database management.</li>
+                    <li>Compound and single-field indexing.</li>
+                    <li>Aggregation pipeline development.</li>
+                    <li>Query execution plan analysis.</li>
+                    <li>Database performance benchmarking.</li>
+                    <li>Data integrity verification.</li>
+                    <li>Database-driven analytics.</li>
+                    <li>Automated regression testing.</li>
+                    <li>Secure database configuration.</li>
+                </ul>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- TESTING AND VALIDATION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit I / Evidence Verification</p>
+                <h2>The Evidence Holds Up</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>31 Automated Analytics Tests Passed</h3>
+
+                <p>
+                    The analytics service was tested to verify
+                    aggregation behavior, statistical calculations,
+                    input validation and appropriate handling
+                    of empty results.
+                </p>
+
+                <h3>18 Functional Regression Tests Passed</h3>
+
+                <p>
+                    Final application testing verified that the
+                    database enhancements operated alongside
+                    the functionality introduced during
+                    previous enhancement stages.
+                </p>
+
+                <h3>Four Automated Regression Suites Passed</h3>
+
+                <ul>
+                    <li>Database test suite.</li>
+                    <li>Rescue service test suite.</li>
+                    <li>Ranking service test suite.</li>
+                    <li>Analytics service test suite.</li>
+                </ul>
+
+                <h3>Additional Validation</h3>
+
+                <ul>
+                    <li>Successful index creation and verification.</li>
+                    <li>Successful database benchmarking.</li>
+                    <li>Preservation of all 10,000 records.</li>
+                    <li>Successful dashboard integration.</li>
+                </ul>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- COURSE OUTCOMES -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Exhibit J / Academic Alignment</p>
+                <h2>Connecting the Final Pieces</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <h3>Course Outcome 3</h3>
+
+                <p>
+                    Demonstrated the ability to design and evaluate
+                    computing solutions through database indexing,
+                    query execution analysis, performance benchmarking
+                    and consideration of database design trade-offs.
+                </p>
+
+                <h3>Course Outcome 4</h3>
+
+                <p>
+                    Demonstrated the application of appropriate
+                    computing tools and techniques through MongoDB
+                    aggregation pipelines, database optimization
+                    and the integration of analytical functionality
+                    that supports organizational objectives.
+                </p>
+
+                <h3>Course Outcome 5</h3>
+
+                <p>
+                    Demonstrated a security mindset through
+                    environment-based credential management,
+                    input validation, isolated development practices
+                    and preservation of original database records.
+                </p>
+
+                <h3>Supporting Professional Communication</h3>
+
+                <p>
+                    Technical documentation, benchmark evidence
+                    and analytical visualizations also support
+                    the communication of technical information
+                    to audiences with different levels of
+                    technical expertise.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PROFESSIONAL REFLECTION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Investigator's Notes</p>
+                <h2>The Bigger Picture Was in the Data</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <p>
+                    This final enhancement helped me recognize
+                    that databases are much more than places
+                    where applications store information.
+                    They are essential components of application
+                    performance, reliability and decision-making.
+                </p>
+
+                <p>
+                    My previous professional experience in
+                    financial technology introduced me to the
+                    importance of working with data and
+                    understanding how technical systems support
+                    business operations.
+                </p>
+
+                <p>
+                    Revisiting these concepts through my capstone
+                    allowed me to approach database development
+                    with a stronger understanding of performance
+                    measurement, data integrity and the importance
+                    of evaluating technical decisions using evidence.
+                </p>
+
+                <p>
+                    One of the most meaningful aspects of this
+                    enhancement was seeing how software engineering,
+                    algorithms and database technologies could
+                    work together within the same application.
+                </p>
+
+                <p>
+                    As I continue pursuing opportunities that
+                    combine software engineering, technical
+                    project management and leadership, I want
+                    to carry this perspective into my professional
+                    work.
+                </p>
+
+                <p>
+                    Technology should not simply function.
+                    It should provide meaningful value, support
+                    informed decisions and address the needs
+                    of the people who depend on it.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- EVIDENCE DOWNLOADS -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Evidence Locker / Case File 003</p>
+                <h2>Examine the Evidence Yourself</h2>
+            </div>
+
+            <article class="profile-panel">
+
+                <p>
+                    Explore the original artifact, final enhanced
+                    application, database performance evidence
+                    and supporting technical documentation.
+                </p>
+
+                <div class="button-group">
+
+                    <a class="btn btn-secondary"
+                       href="downloads/Original_Artifact.zip"
+                       download>
+                        Original Artifact
+                    </a>
+
+                    <a class="btn btn-primary"
+                       href="downloads/Enhancement_Three_Databases.zip"
+                       download>
+                        Final Enhanced Artifact
+                    </a>
+
+                    <a class="btn btn-secondary"
+                       href="narratives/enhancement-three.docx"
+                       download>
+                        Enhancement Narrative
+                    </a>
+
+                    <a class="btn btn-secondary"
+                       href="artifacts/enhancement-three/README.md">
+                        Technical Documentation
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- FINAL INVESTIGATION CONCLUSION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    Final Investigation / Enhancement Complete
+                </p>
+
+                <h2 style="color: #e9a6c5;">
+                    Case Closed.
+                </h2>
+
+                <p>
+                    Three investigations. One evolving application.
+                    A stronger software architecture, an explainable
+                    ranking algorithm and a more capable database.
+                </p>
+
+                <p>
+                    The evidence tells a story of technical growth,
+                    curiosity, persistence and the ability to connect
+                    computing solutions with meaningful organizational
+                    objectives.
+                </p>
+
+                <p>
+                    The capstone investigation may be ending,
+                    but my journey in technology is far from over.
+                </p>
+
+            </div>
+
+            <div class="button-group">
+
+                <a class="btn btn-secondary"
+                   href="algorithms.html">
+                    Previous Case: Algorithms
+                </a>
+
+                <a class="btn btn-primary"
+                   href="index.html">
+                    Return to Headquarters
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+
+        <p class="eyebrow">
+            ACRP / THE CODE FILES
+        </p>
+
+        <p>
+            &copy; 2026 Annie Carolina Rosario Pena.
+        </p>
+
+        <p>
+            Designed with curiosity, purpose
+            and a little mystery.
+        </p>
+
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="64"
+     height="80"
+     viewBox="0 0 64 80">
+
+    <defs>
+
+        <!-- Neon pink gradient -->
+        <linearGradient id="markerGradient"
+                        x1="0" y1="0"
+                        x2="0" y2="1">
+
+            <stop offset="0%"
+                  stop-color="#FF9BD5"/>
+
+            <stop offset="100%"
+                  stop-color="#F52B94"/>
+
+        </linearGradient>
+
+        <!-- Neon glow effect -->
+        <filter id="markerGlow"
+                x="-100%" y="-100%"
+                width="300%" height="300%">
+
+            <feGaussianBlur stdDeviation="4"
+                            result="glow"/>
+
+            <feMerge>
+                <feMergeNode in="glow"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+
+        </filter>
+
+    </defs>
+
+    <!-- Location marker -->
+    <g filter="url(#markerGlow)">
+
+        <path d="M32 8
+                 C18 8 10 18 10 31
+                 C10 46 32 70 32 70
+                 C32 70 54 46 54 31
+                 C54 18 46 8 32 8 Z"
+
+              fill="url(#markerGradient)"
+              stroke="#FFB7E1"
+              stroke-width="1.5"/>
+
+        <!-- Marker center -->
+        <circle cx="32"
+                cy="30"
+                r="9"
+                fill="#FFF0FA"/>
+
+    </g>
+
+</svg>

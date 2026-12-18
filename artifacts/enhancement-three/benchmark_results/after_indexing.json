@@ -1,0 +1,252 @@
+{
+    "database": "aac_capstone",
+    "collection": "animals",
+    "document_count": 10000,
+    "benchmark_phase": "after_indexing",
+    "executions_per_query": 5,
+    "indexes": {
+        "_id_": {
+            "v": 2,
+            "key": [
+                [
+                    "_id",
+                    1
+                ]
+            ]
+        },
+        "idx_rescue_category": {
+            "v": 2,
+            "key": [
+                [
+                    "animal_type",
+                    1
+                ],
+                [
+                    "sex_upon_outcome",
+                    1
+                ],
+                [
+                    "breed",
+                    1
+                ],
+                [
+                    "age_upon_outcome_in_weeks",
+                    1
+                ]
+            ]
+        },
+        "idx_breed_age": {
+            "v": 2,
+            "key": [
+                [
+                    "breed",
+                    1
+                ],
+                [
+                    "age_upon_outcome_in_weeks",
+                    1
+                ]
+            ]
+        },
+        "idx_age": {
+            "v": 2,
+            "key": [
+                [
+                    "age_upon_outcome_in_weeks",
+                    1
+                ]
+            ]
+        },
+        "idx_animal_id": {
+            "v": 2,
+            "key": [
+                [
+                    "animal_id",
+                    1
+                ]
+            ]
+        }
+    },
+    "results": [
+        {
+            "query_name": "All Animal Records",
+            "query": {},
+            "records_returned": 10000,
+            "minimum_client_time_ms": 35.449,
+            "median_client_time_ms": 36.533,
+            "maximum_client_time_ms": 60.462,
+            "median_server_time_ms": 2,
+            "documents_examined": 10000,
+            "index_keys_examined": 0,
+            "query_stages": [
+                "COLLSCAN"
+            ]
+        },
+        {
+            "query_name": "Water Rescue",
+            "query": {
+                "animal_type": "Dog",
+                "breed": {
+                    "$in": [
+                        "Labrador Retriever Mix",
+                        "Chesapeake Bay Retriever",
+                        "Newfoundland"
+                    ]
+                },
+                "sex_upon_outcome": "Intact Female",
+                "age_upon_outcome_in_weeks": {
+                    "$gte": 26,
+                    "$lte": 156
+                }
+            },
+            "records_returned": 17,
+            "minimum_client_time_ms": 0.531,
+            "median_client_time_ms": 0.593,
+            "maximum_client_time_ms": 1.637,
+            "median_server_time_ms": 0,
+            "documents_examined": 17,
+            "index_keys_examined": 21,
+            "query_stages": [
+                "FETCH",
+                "IXSCAN"
+            ]
+        },
+        {
+            "query_name": "Mountain Rescue",
+            "query": {
+                "animal_type": "Dog",
+                "breed": {
+                    "$in": [
+                        "German Shepherd",
+                        "Alaskan Malamute",
+                        "Old English Sheepdog",
+                        "Siberian Husky",
+                        "Rottweiler"
+                    ]
+                },
+                "sex_upon_outcome": "Intact Male",
+                "age_upon_outcome_in_weeks": {
+                    "$gte": 26,
+                    "$lte": 156
+                }
+            },
+            "records_returned": 5,
+            "minimum_client_time_ms": 0.537,
+            "median_client_time_ms": 0.563,
+            "maximum_client_time_ms": 0.7,
+            "median_server_time_ms": 0,
+            "documents_examined": 5,
+            "index_keys_examined": 12,
+            "query_stages": [
+                "FETCH",
+                "IXSCAN"
+            ]
+        },
+        {
+            "query_name": "Disaster Rescue",
+            "query": {
+                "animal_type": "Dog",
+                "breed": {
+                    "$in": [
+                        "Doberman Pinscher",
+                        "German Shepherd",
+                        "Golden Retriever",
+                        "Bloodhound",
+                        "Rottweiler"
+                    ]
+                },
+                "sex_upon_outcome": "Intact Male",
+                "age_upon_outcome_in_weeks": {
+                    "$gte": 20,
+                    "$lte": 300
+                }
+            },
+            "records_returned": 4,
+            "minimum_client_time_ms": 0.446,
+            "median_client_time_ms": 0.582,
+            "maximum_client_time_ms": 0.716,
+            "median_server_time_ms": 0,
+            "documents_examined": 4,
+            "index_keys_examined": 10,
+            "query_stages": [
+                "FETCH",
+                "IXSCAN"
+            ]
+        },
+        {
+            "query_name": "Custom Breed Search",
+            "query": {
+                "breed": "Labrador Retriever Mix"
+            },
+            "records_returned": 608,
+            "minimum_client_time_ms": 3.844,
+            "median_client_time_ms": 4.204,
+            "maximum_client_time_ms": 4.425,
+            "median_server_time_ms": 1,
+            "documents_examined": 608,
+            "index_keys_examined": 608,
+            "query_stages": [
+                "FETCH",
+                "IXSCAN"
+            ]
+        },
+        {
+            "query_name": "Custom Age Range",
+            "query": {
+                "age_upon_outcome_in_weeks": {
+                    "$gte": 26,
+                    "$lte": 156
+                }
+            },
+            "records_returned": 4182,
+            "minimum_client_time_ms": 20.583,
+            "median_client_time_ms": 21.492,
+            "maximum_client_time_ms": 30.946,
+            "median_server_time_ms": 7,
+            "documents_examined": 4182,
+            "index_keys_examined": 4182,
+            "query_stages": [
+                "FETCH",
+                "IXSCAN"
+            ]
+        },
+        {
+            "query_name": "Combined Breed and Age Search",
+            "query": {
+                "breed": "Labrador Retriever Mix",
+                "age_upon_outcome_in_weeks": {
+                    "$gte": 26,
+                    "$lte": 156
+                }
+            },
+            "records_returned": 249,
+            "minimum_client_time_ms": 1.773,
+            "median_client_time_ms": 1.959,
+            "maximum_client_time_ms": 2.42,
+            "median_server_time_ms": 0,
+            "documents_examined": 249,
+            "index_keys_examined": 249,
+            "query_stages": [
+                "FETCH",
+                "IXSCAN"
+            ]
+        },
+        {
+            "query_name": "Animal ID Lookup",
+            "query": {
+                "animal_id": "A746874"
+            },
+            "records_returned": 1,
+            "minimum_client_time_ms": 0.353,
+            "median_client_time_ms": 0.516,
+            "maximum_client_time_ms": 0.554,
+            "median_server_time_ms": 0,
+            "documents_examined": 1,
+            "index_keys_examined": 1,
+            "query_stages": [
+                "FETCH",
+                "IXSCAN"
+            ]
+        }
+    ]
+}

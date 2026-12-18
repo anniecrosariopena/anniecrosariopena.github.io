@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1200 130"
+     preserveAspectRatio="xMidYMid meet">
+
+    <defs>
+
+        <!-- Background gradient -->
+        <linearGradient id="footerGradient"
+                        x1="0" y1="0"
+                        x2="0" y2="1">
+            <stop offset="0%"
+                  stop-color="#100D20"
+                  stop-opacity="0"/>
+
+            <stop offset="100%"
+                  stop-color="#382063"
+                  stop-opacity="0.7"/>
+        </linearGradient>
+
+        <!-- Neon glow effect -->
+        <filter id="neonGlow"
+                x="-50%" y="-50%"
+                width="200%" height="200%">
+            <feGaussianBlur stdDeviation="3"
+                            result="glow"/>
+
+            <feMerge>
+                <feMergeNode in="glow"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+
+        <!-- Original palm tree artwork -->
+        <g id="footerPalm"
+           fill="none"
+           stroke="#FF70B4"
+           stroke-width="2.5"
+           stroke-linecap="round">
+
+            <!-- Palm trunk -->
+            <path d="M55 130 Q70 75 48 36"/>
+
+            <!-- Palm leaves -->
+            <path d="M48 36 Q20 2 3 28"/>
+            <path d="M48 36 Q17 18 0 49"/>
+            <path d="M48 36 Q14 40 13 72"/>
+            <path d="M48 36 Q42 0 22 5"/>
+            <path d="M48 36 Q67 0 91 12"/>
+            <path d="M48 36 Q88 10 105 38"/>
+            <path d="M48 36 Q86 34 95 67"/>
+            <path d="M48 36 Q64 47 65 78"/>
+
+        </g>
+
+    </defs>
+
+    <!-- Footer background -->
+    <rect width="1200"
+          height="130"
+          fill="url(#footerGradient)"/>
+
+    <!-- Neon mountain landscape -->
+    <g fill="none"
+       stroke="#FF4B9E"
+       stroke-linejoin="round"
+       filter="url(#neonGlow)">
+
+        <path stroke-width="2"
+              d="M0 125
+                 L120 100
+                 L175 68
+                 L220 91
+                 L265 83
+                 L310 110
+                 L345 103
+                 L410 125
+
+                 H790
+
+                 L850 107
+                 L890 115
+                 L950 75
+                 L985 94
+                 L1030 65
+                 L1100 105
+                 L1200 125"/>
+
+    </g>
+
+    <!-- Left palm tree -->
+    <use href="#footerPalm"
+         transform="translate(20 0)"
+         filter="url(#neonGlow)"/>
+
+    <!-- Right palm tree -->
+    <use href="#footerPalm"
+         transform="translate(1180 0) scale(-1 1)"
+         filter="url(#neonGlow)"/>
+
+    <!-- Neon horizon -->
+    <path d="M0 129 H1200"
+          stroke="#FF70B4"
+          stroke-width="1"
+          opacity="0.5"/>
+
+</svg>

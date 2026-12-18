@@ -1,0 +1,193 @@
+{
+    "database": "aac_capstone",
+    "collection": "animals",
+    "document_count": 10000,
+    "benchmark_phase": "before_indexing",
+    "executions_per_query": 5,
+    "indexes": {
+        "_id_": {
+            "v": 2,
+            "key": [
+                [
+                    "_id",
+                    1
+                ]
+            ]
+        }
+    },
+    "results": [
+        {
+            "query_name": "All Animal Records",
+            "query": {},
+            "records_returned": 10000,
+            "minimum_client_time_ms": 36.559,
+            "median_client_time_ms": 50.817,
+            "maximum_client_time_ms": 72.458,
+            "median_server_time_ms": 3,
+            "documents_examined": 10000,
+            "index_keys_examined": 0,
+            "query_stages": [
+                "COLLSCAN"
+            ]
+        },
+        {
+            "query_name": "Water Rescue",
+            "query": {
+                "animal_type": "Dog",
+                "breed": {
+                    "$in": [
+                        "Labrador Retriever Mix",
+                        "Chesapeake Bay Retriever",
+                        "Newfoundland"
+                    ]
+                },
+                "sex_upon_outcome": "Intact Female",
+                "age_upon_outcome_in_weeks": {
+                    "$gte": 26,
+                    "$lte": 156
+                }
+            },
+            "records_returned": 17,
+            "minimum_client_time_ms": 6.193,
+            "median_client_time_ms": 9.058,
+            "maximum_client_time_ms": 10.676,
+            "median_server_time_ms": 9,
+            "documents_examined": 10000,
+            "index_keys_examined": 0,
+            "query_stages": [
+                "COLLSCAN"
+            ]
+        },
+        {
+            "query_name": "Mountain Rescue",
+            "query": {
+                "animal_type": "Dog",
+                "breed": {
+                    "$in": [
+                        "German Shepherd",
+                        "Alaskan Malamute",
+                        "Old English Sheepdog",
+                        "Siberian Husky",
+                        "Rottweiler"
+                    ]
+                },
+                "sex_upon_outcome": "Intact Male",
+                "age_upon_outcome_in_weeks": {
+                    "$gte": 26,
+                    "$lte": 156
+                }
+            },
+            "records_returned": 5,
+            "minimum_client_time_ms": 7.377,
+            "median_client_time_ms": 9.501,
+            "maximum_client_time_ms": 9.83,
+            "median_server_time_ms": 8,
+            "documents_examined": 10000,
+            "index_keys_examined": 0,
+            "query_stages": [
+                "COLLSCAN"
+            ]
+        },
+        {
+            "query_name": "Disaster Rescue",
+            "query": {
+                "animal_type": "Dog",
+                "breed": {
+                    "$in": [
+                        "Doberman Pinscher",
+                        "German Shepherd",
+                        "Golden Retriever",
+                        "Bloodhound",
+                        "Rottweiler"
+                    ]
+                },
+                "sex_upon_outcome": "Intact Male",
+                "age_upon_outcome_in_weeks": {
+                    "$gte": 20,
+                    "$lte": 300
+                }
+            },
+            "records_returned": 4,
+            "minimum_client_time_ms": 8.204,
+            "median_client_time_ms": 9.002,
+            "maximum_client_time_ms": 9.647,
+            "median_server_time_ms": 8,
+            "documents_examined": 10000,
+            "index_keys_examined": 0,
+            "query_stages": [
+                "COLLSCAN"
+            ]
+        },
+        {
+            "query_name": "Custom Breed Search",
+            "query": {
+                "breed": "Labrador Retriever Mix"
+            },
+            "records_returned": 608,
+            "minimum_client_time_ms": 6.828,
+            "median_client_time_ms": 7.076,
+            "maximum_client_time_ms": 7.575,
+            "median_server_time_ms": 6,
+            "documents_examined": 10000,
+            "index_keys_examined": 0,
+            "query_stages": [
+                "COLLSCAN"
+            ]
+        },
+        {
+            "query_name": "Custom Age Range",
+            "query": {
+                "age_upon_outcome_in_weeks": {
+                    "$gte": 26,
+                    "$lte": 156
+                }
+            },
+            "records_returned": 4182,
+            "minimum_client_time_ms": 24.308,
+            "median_client_time_ms": 25.327,
+            "maximum_client_time_ms": 36.577,
+            "median_server_time_ms": 11,
+            "documents_examined": 10000,
+            "index_keys_examined": 0,
+            "query_stages": [
+                "COLLSCAN"
+            ]
+        },
+        {
+            "query_name": "Combined Breed and Age Search",
+            "query": {
+                "breed": "Labrador Retriever Mix",
+                "age_upon_outcome_in_weeks": {
+                    "$gte": 26,
+                    "$lte": 156
+                }
+            },
+            "records_returned": 249,
+            "minimum_client_time_ms": 6.82,
+            "median_client_time_ms": 8.09,
+            "maximum_client_time_ms": 8.795,
+            "median_server_time_ms": 7,
+            "documents_examined": 10000,
+            "index_keys_examined": 0,
+            "query_stages": [
+                "COLLSCAN"
+            ]
+        },
+        {
+            "query_name": "Animal ID Lookup",
+            "query": {
+                "animal_id": "A746874"
+            },
+            "records_returned": 1,
+            "minimum_client_time_ms": 6.284,
+            "median_client_time_ms": 6.782,
+            "maximum_client_time_ms": 7.229,
+            "median_server_time_ms": 7,
+            "documents_examined": 10000,
+            "index_keys_examined": 0,
+            "query_stages": [
+                "COLLSCAN"
+            ]
+        }
+    ]
+}

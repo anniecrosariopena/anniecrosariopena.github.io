@@ -1,0 +1,1021 @@
+/* ==================================================
+   Grazioso Salvare Rescue Dashboard
+   Theme: Retro Miami Sunset
+   CS-499 Computer Science Capstone
+   ================================================== */
+
+
+/* Global design system */
+
+:root {
+    --background: #100D20;
+    --surface: #1C1930;
+    --surface-light: #27223D;
+    --deep-violet: #382063;
+
+    --neon-pink: #FF70B4;
+    --sunset-peach: #FFAD75;
+    --electric-cyan: #61E5E2;
+
+    --text-primary: #E8E1F2;
+    --text-secondary: #B9A8D1;
+
+    --border-color: #493557;
+    --success-color: #61E5A5;
+    --error-color: #FF758F;
+
+    --sunset-gradient: linear-gradient(
+        135deg,
+        #382063,
+        #E94D9C,
+        #FFAD75
+    );
+
+    --button-gradient: linear-gradient(
+        110deg,
+        #FF70B4,
+        #FFAD75
+    );
+
+    --panel-shadow: 0 8px 25px
+        rgba(0, 0, 0, 0.25);
+}
+
+
+/* Global page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(233, 77, 156, 0.12),
+            transparent 45%
+        ),
+        linear-gradient(
+            160deg,
+            #100D20,
+            #1D1535,
+            #100D20
+        );
+
+    color: var(--text-primary);
+
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+
+    color-scheme: dark;
+}
+
+
+/* Main dashboard container */
+
+.dashboard-container {
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+
+/* Retro hero banner */
+
+.dashboard-header {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 240px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    padding: 40px;
+
+    background: linear-gradient(
+        115deg,
+        #211331 10%,
+        #382063 40%,
+        #A64287 75%,
+        #FFAD75 100%
+    );
+
+    border: 1px solid var(--neon-pink);
+    border-radius: 20px;
+
+    box-shadow:
+        0 0 30px rgba(255, 112, 180, 0.15),
+        var(--panel-shadow);
+}
+
+.header-content {
+    position: relative;
+    z-index: 1;
+}
+
+.dashboard-header h1 {
+    margin: 10px 0;
+
+    font-size: clamp(30px, 4vw, 58px);
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.1;
+
+    color: #FFD0E6;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    text-shadow: 3px 3px 0 #382063;
+}
+
+.dashboard-header h3 {
+    color: #FFD0A0;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.dashboard-header p {
+    color: #F2DDF0;
+}
+
+.header-eyebrow {
+    color: var(--electric-cyan);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.dashboard-logo {
+    position: relative;
+    z-index: 1;
+
+    width: 130px;
+    height: auto;
+
+    padding: 12px;
+
+    background: #FFFFFF;
+    border-radius: 14px;
+
+    box-shadow: 0 0 25px
+        rgba(255, 112, 180, 0.35);
+}
+
+
+/* Decorative retro sunset */
+
+.dashboard-header::after {
+    content: "";
+
+    position: absolute;
+    right: 8%;
+    bottom: -65px;
+
+    width: 290px;
+    height: 290px;
+
+    border-radius: 50%;
+
+    background: repeating-linear-gradient(
+        to bottom,
+        #FFAD75 0px,
+        #FF70B4 18px,
+        transparent 18px,
+        transparent 23px
+    );
+
+    opacity: 0.25;
+    pointer-events: none;
+}
+
+
+/* Typography */
+
+h1 {
+    color: var(--neon-pink);
+    font-weight: 900;
+}
+
+h2,
+h3,
+h4 {
+    color: var(--sunset-peach);
+}
+
+p,
+label {
+    color: var(--text-primary);
+}
+
+.section-title {
+    margin: 0 0 20px;
+
+    color: var(--sunset-peach);
+
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-description {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+
+/* Dashboard panels */
+
+.dashboard-panel {
+    margin-top: 24px;
+    padding: 24px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+
+    box-shadow: var(--panel-shadow);
+}
+
+hr {
+    border: none;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--neon-pink),
+        var(--electric-cyan),
+        transparent
+    );
+
+    margin: 25px 0;
+}
+
+
+/* Rescue category selection */
+
+#filter-type {
+    display: grid !important;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 14px;
+}
+
+#filter-type label {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 90px;
+    margin: 0 !important;
+    padding: 18px;
+
+    background: var(--surface-light);
+
+    color: var(--text-primary) !important;
+
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+
+    font-weight: 600;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+#filter-type label:hover {
+    border-color: var(--neon-pink);
+
+    box-shadow: 0 0 15px
+        rgba(255, 112, 180, 0.15);
+}
+
+#filter-type label:has(input:checked) {
+    background: rgba(97, 229, 226, 0.08);
+
+    border-color: var(--electric-cyan);
+
+    color: var(--electric-cyan) !important;
+
+    box-shadow: 0 0 15px
+        rgba(97, 229, 226, 0.15);
+}
+
+#filter-type input {
+    accent-color: var(--neon-pink);
+}
+
+
+/* Search controls */
+
+.search-controls {
+    display: grid;
+
+    grid-template-columns:
+        2fr 1fr 1fr;
+
+    gap: 20px;
+}
+
+.search-field {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+    min-width: 0;
+}
+
+.search-field label {
+    color: var(--text-secondary);
+    font-weight: 600;
+    font-size: 13px;
+}
+
+#breed-input,
+#min-age-input,
+#max-age-input {
+    width: 100% !important;
+    min-width: 0;
+}
+
+input[type="text"],
+input[type="number"] {
+    background-color: var(--background);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+
+    padding: 12px;
+
+    min-height: 44px;
+
+    font-size: 14px;
+}
+
+input::placeholder {
+    color: var(--text-secondary);
+}
+
+input:focus {
+    outline: 2px solid var(--electric-cyan);
+    border-color: var(--electric-cyan);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: var(--neon-pink);
+    cursor: pointer;
+}
+
+
+/* Search and reset buttons */
+
+.search-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-top: 22px;
+}
+
+#search-button {
+    background: var(--button-gradient) !important;
+    color: #100D20 !important;
+
+    border: none !important;
+    border-radius: 8px !important;
+
+    padding: 14px 26px !important;
+
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+    transition: box-shadow 0.2s ease;
+}
+
+#search-button:hover {
+    box-shadow: 0 0 20px
+        rgba(255, 112, 180, 0.45);
+}
+
+#reset-button {
+    background: transparent !important;
+    color: var(--electric-cyan) !important;
+
+    border: 1px solid
+        var(--electric-cyan) !important;
+
+    border-radius: 8px !important;
+
+    margin-left: 0 !important;
+    padding: 14px 26px !important;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+}
+
+#reset-button:hover {
+    background: rgba(
+        97, 229, 226, 0.12
+    ) !important;
+}
+
+
+/* Search status messages */
+
+#search-status {
+    margin-top: 18px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.status-success {
+    color: var(--success-color);
+}
+
+.status-warning {
+    color: var(--sunset-peach);
+}
+
+.status-error {
+    color: var(--error-color);
+}
+
+
+/* Animal records table */
+
+#datatable-id {
+    width: 100%;
+}
+
+#datatable-id .dash-spreadsheet-container {
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+#datatable-id .dash-header {
+    background-color: var(--deep-violet) !important;
+
+    color: var(--electric-cyan) !important;
+
+    border-color: var(--border-color) !important;
+}
+
+#datatable-id .dash-cell {
+    color: var(--text-primary) !important;
+
+    border-color: var(--border-color) !important;
+
+    font-family: "Segoe UI", Arial, sans-serif !important;
+}
+
+#datatable-id .dash-filter {
+    background: var(--background) !important;
+    border-color: var(--border-color) !important;
+}
+
+#datatable-id .dash-filter input {
+    background: transparent !important;
+    color: var(--text-primary) !important;
+
+    border: none !important;
+
+    min-height: 30px;
+    padding: 4px;
+}
+
+#datatable-id .dash-filter input::placeholder {
+    color: var(--text-secondary) !important;
+}
+
+#datatable-id .previous-next-container {
+    padding: 15px 0;
+    color: var(--text-primary);
+}
+
+#datatable-id .previous-next-container button {
+    background: var(--surface-light);
+
+    color: var(--electric-cyan);
+
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+#datatable-id .current-page {
+    background: var(--background);
+    color: var(--text-primary);
+}
+
+
+/* Candidate comparison */
+
+.comparison-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.candidate-card {
+    min-width: 0;
+    padding: 24px;
+
+    background: linear-gradient(
+        145deg,
+        var(--surface-light),
+        var(--surface)
+    );
+
+    border: 1px solid var(--neon-pink);
+    border-radius: 12px;
+
+    box-shadow: 0 0 15px
+        rgba(255, 112, 180, 0.08);
+}
+
+.candidate-card h4 {
+    margin-top: 0;
+
+    color: var(--neon-pink);
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.candidate-card strong {
+    color: var(--electric-cyan);
+}
+
+.candidate-card p {
+    color: var(--text-primary);
+}
+
+
+/* Analytics section */
+
+.analytics-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+.analytics-card {
+    min-width: 0;
+    padding: 18px;
+
+    background: var(--background);
+
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.analytics-card h4 {
+    margin-top: 0;
+    color: var(--electric-cyan);
+}
+
+#graph-id,
+#map-id {
+    min-width: 0;
+}
+
+
+/* Geolocation map */
+
+.leaflet-container {
+    background: var(--surface-light);
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+    background: var(--surface);
+    color: var(--text-primary);
+}
+
+.leaflet-popup-content h4 {
+    color: var(--neon-pink);
+}
+
+.leaflet-control-zoom a {
+    background: var(--surface) !important;
+    color: var(--electric-cyan) !important;
+}
+
+.leaflet-control-attribution {
+    background: var(--surface) !important;
+    color: var(--text-secondary) !important;
+}
+
+.leaflet-control-attribution a {
+    color: var(--electric-cyan) !important;
+}
+
+
+/* Footer */
+
+.dashboard-footer {
+    margin-top: 30px;
+    padding: 25px;
+
+    text-align: center;
+
+    border-top: 1px solid var(--border-color);
+}
+
+.dashboard-footer p {
+    color: var(--text-secondary);
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+
+/* Keyboard accessibility */
+
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--electric-cyan);
+    outline-offset: 4px;
+}
+
+
+/* Scrollbars */
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--deep-violet);
+    border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--neon-pink);
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 1000px) {
+
+    #filter-type {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-container {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .dashboard-container {
+        padding: 12px;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding: 25px;
+    }
+
+    .dashboard-logo {
+        width: 90px;
+    }
+
+    .dashboard-panel {
+        padding: 16px;
+    }
+
+    .search-controls,
+    .comparison-grid,
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #filter-type {
+        grid-template-columns: 1fr;
+    }
+
+    #filter-type label {
+        min-height: 60px;
+    }
+
+    .search-actions {
+        flex-direction: column;
+    }
+
+    #search-button,
+    #reset-button {
+        width: 100%;
+    }
+}
+
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* ==================================================
+   RETRO MIAMI SUNSET HERO BANNER
+   ================================================== */
+
+.dashboard-hero {
+    position: relative;
+    overflow: hidden;
+
+    background:
+        url("./sunset-banner.svg")
+        center center / cover no-repeat;
+
+    min-height: 220px;
+    padding: 28px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border: 1px solid #FF70B4;
+    border-radius: 16px;
+
+    box-shadow:
+        0 0 18px rgba(255, 112, 180, 0.25),
+        inset 0 0 20px rgba(255, 112, 180, 0.08);
+}
+
+
+/* Hero text */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-eyebrow {
+    color: #FFAD75;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0 0 10px;
+}
+
+.dashboard-hero h1 {
+    font-family: "Arial Black", Arial, sans-serif;
+    font-size: clamp(26px, 3vw, 48px);
+    font-weight: 900;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+
+    color: #FFF0E8;
+    margin: 0;
+    line-height: 1.05;
+
+    text-shadow: 3px 3px 0 #64205F;
+}
+
+.dashboard-hero h2 {
+    font-family: "Arial Black", Arial, sans-serif;
+    font-size: clamp(22px, 2.5vw, 38px);
+    font-weight: 900;
+    font-style: italic;
+    text-transform: uppercase;
+
+    color: #FF70B4;
+    margin: 0 0 8px;
+    line-height: 1.1;
+}
+
+.hero-subtitle {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+.dashboard-hero img {
+    position: relative;
+    z-index: 2;
+
+    filter: drop-shadow(
+        0 0 12px rgba(255, 112, 180, 0.6)
+    );
+}
+
+
+/* Responsive banner */
+
+@media (max-width: 768px) {
+    .dashboard-hero {
+        padding: 24px;
+        background-position: 65% center;
+    }
+
+    .dashboard-hero img {
+        max-width: 65px;
+        height: auto !important;
+    }
+}
+
+/* Ensure sunset artwork overrides previous backgrounds */
+
+.dashboard-hero {
+    background-image: url("sunset-banner.svg") !important;
+    background-size: 100% 100% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-color: #170D30 !important;
+}
+
+.dashboard-hero::before,
+.dashboard-hero::after {
+    background: none !important;
+}
+
+/* ==================================================
+   RETRO RESCUE CATEGORY ICONS
+   ================================================== */
+
+.rescue-option-content {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    font-weight: 600;
+    color: #E8E1F2;
+}
+
+.rescue-icon {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    flex-shrink: 0;
+
+    filter: drop-shadow(
+        0 0 6px rgba(255, 112, 180, 0.45)
+    );
+}
+
+.rescue-options label {
+    cursor: pointer;
+    transition: box-shadow 0.2s ease;
+}
+
+.rescue-options label:hover {
+    border-color: #FF70B4;
+    box-shadow: 0 0 12px rgba(255, 112, 180, 0.25);
+}
+
+.rescue-options label:has(input:checked) {
+    border-color: #61E5E2;
+
+    box-shadow:
+        0 0 12px rgba(97, 229, 226, 0.30);
+}
+
+@media (max-width: 768px) {
+    .rescue-icon {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* ==================================================
+   Retro Miami Footer
+   ================================================== */
+
+.dashboard-footer {
+    position: relative;
+
+    background-image: url("./retro-footer.svg");
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 100% 100%;
+
+    min-height: 130px;
+    padding: 20px 100px 30px;
+
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+
+    margin-top: 15px;
+}
+
+.dashboard-footer h3,
+.dashboard-footer h4,
+.dashboard-footer strong {
+    color: var(--neon-pink);
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    text-shadow: 0 0 12px
+        rgba(255, 112, 180, 0.55);
+}
+
+.dashboard-footer p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin: 4px 0;
+}
+
+@media (max-width: 768px) {
+    .dashboard-footer {
+        padding: 20px 35px 30px;
+        background-size: cover;
+    }
+}
+
+/* Retro dark geolocation map */
+
+.retro-map-tiles {
+     filter: grayscale(100%)
+            invert(100%)
+            sepia(100%)
+            hue-rotate(155deg)
+            saturate(180%)
+            brightness(85%)
+            contrast(105%);
+}
+
+.leaflet-container {
+    background: #101323 !important;
+}
+
+.leaflet-control-zoom a {
+    background: #1b1930 !important;
+    color: #59e1e5 !important;
+    border-color: #59e1e5 !important;
+}
+
+.leaflet-control-attribution {
+    background: rgba(16, 19, 35, 0.85) !important;
+    color: #c8bddb !important;
+}
+
+.leaflet-control-attribution a {
+    color: #59e1e5 !important;
+}
+
+/* Neon pink geolocation marker */
+
+.retro-map-marker {
+    filter: drop-shadow(0 0 5px #ff4a9e)
+            drop-shadow(0 0 10px #ff4a9e);
+}
